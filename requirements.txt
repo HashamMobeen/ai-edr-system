@@ -1,0 +1,34 @@
+# AI-EDR System Requirements
+# Core dependencies
+
+# System Monitoring
+psutil>=5.9.0
+watchdog>=3.0.0
+
+# Data Processing
+pandas>=2.0.0
+numpy>=1.24.0
+
+# Machine Learning
+scikit-learn>=1.3.0
+joblib>=1.3.0
+
+# GUI
+customtkinter>=5.2.0
+pillow>=10.0.0
+
+# Database
+# sqlite3 is built-in
+
+# Networking
+requests>=2.31.0
+
+# Visualization
+matplotlib>=3.7.0
+
+# Threading & Async
+schedule>=1.2.0
+
+# Logging
+colorama>=0.4.6
+
