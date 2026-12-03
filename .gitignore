@@ -1,2 +1,6 @@
 /PROJECT_DOCUMENTATION.md
 /reports
+/logs/
+/data/
+/models/*.joblib
+__pycache__/
